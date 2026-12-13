@@ -11,6 +11,8 @@ class PROJECTVESSEL_API UPVNinjaGASGameplayAbility : public UNinjaGASGameplayAbi
 	GENERATED_BODY()
 
 public:
+	UPVNinjaGASGameplayAbility();
+
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "UI")
 	bool bShouldShowInAbilitiesBar = false;
 };
